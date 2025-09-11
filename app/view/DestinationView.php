@@ -9,7 +9,7 @@ class DestinationView{
         require_once "templates/formDestination.phtml";
     }
 
-    public function showFormAddDestination(){
+    public function showFormDestination(){
         require_once "templates/formDestination.phtml";
 
     }

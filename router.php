@@ -52,7 +52,7 @@ require_once "config/config.php";
           $controller->editBooking($params[1]);
         }
       break;
-      case 'formEdit':
+      case 'formEditBooking':
         sessionAuth($res);
         $controller= new BookingController($res);
         $controller->ShowForm("editBooking/",$params[1],"Editar reserva");
@@ -117,6 +117,9 @@ require_once "config/config.php";
           echo "404 Page Not Found"; 
         }
         break;
+      case 'formDestination':
+        $controller= new DestinationController();
+        $controller->showFormDestination('editDestination/');
       default:
         echo "404 Page Not Found"; 
       break;

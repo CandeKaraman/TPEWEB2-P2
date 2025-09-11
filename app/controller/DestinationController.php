@@ -51,8 +51,8 @@ Class DestinationController{
         
     }
 
-    public function showFormAddDestination(){
-        require_once 'templates/formDestination.phtml';
+    public function showFormDestination(){
+        $this->view->showFormDestination();
     }
    
 }

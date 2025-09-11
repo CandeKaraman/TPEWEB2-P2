@@ -77,6 +77,7 @@ class BookingController{
         $destination= $this->getDestinations();
         $this->view->showFormBooking($ruta, $bookingId,$button,$destination);
     }
+    
     public function editBooking($bookingId) {
         $booking = $this->model->getBookings($bookingId);
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
